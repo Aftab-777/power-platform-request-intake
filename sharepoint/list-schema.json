@@ -1,0 +1,42 @@
+{
+  "$comment": "Single source of truth for both SharePoint lists. Provision-Lists.ps1 reads this file.",
+  "lists": [
+    {
+      "title": "RequestCategories",
+      "description": "Service categories, owners, target times and approval rules.",
+      "fields": [
+        {"internalName": "Title", "displayName": "Category", "type": "Text", "required": true, "builtIn": true},
+        {"internalName": "OwnerEmail", "displayName": "Owner Email", "type": "Text", "required": true},
+        {"internalName": "TargetDays", "displayName": "Target Business Days", "type": "Number", "required": true},
+        {"internalName": "RequiresApproval", "displayName": "Always Requires Approval", "type": "Boolean", "required": false},
+        {"internalName": "ApprovalThreshold", "displayName": "Approval Threshold (CAD)", "type": "Currency", "required": true},
+        {"internalName": "ApproverEmail", "displayName": "Approver Email", "type": "Text", "required": true},
+        {"internalName": "IsActive", "displayName": "Active", "type": "Boolean", "required": false, "default": "1"}
+      ],
+      "seed": "categories.csv"
+    },
+    {
+      "title": "ServiceRequests",
+      "description": "One item per service request submitted through the Canvas app.",
+      "fields": [
+        {"internalName": "Title", "displayName": "Summary", "type": "Text", "required": true, "builtIn": true},
+        {"internalName": "RequestID", "displayName": "Request ID", "type": "Text", "required": false},
+        {"internalName": "Category", "displayName": "Category", "type": "Lookup", "lookupList": "RequestCategories", "showField": "Title", "required": true},
+        {"internalName": "Priority", "displayName": "Priority", "type": "Choice", "choices": ["Low", "Normal", "High", "Urgent"], "default": "Normal", "required": true},
+        {"internalName": "Status", "displayName": "Status", "type": "Choice", "choices": ["Submitted", "Pending Approval", "Assigned", "In Progress", "Resolved", "Rejected", "Cancelled"], "default": "Submitted", "required": true},
+        {"internalName": "Location", "displayName": "Location", "type": "Text", "required": true},
+        {"internalName": "Details", "displayName": "Details", "type": "Note", "required": true},
+        {"internalName": "EstimatedCost", "displayName": "Estimated Cost (CAD)", "type": "Currency", "required": false},
+        {"internalName": "RequestedBy", "displayName": "Requested By", "type": "User", "required": true},
+        {"internalName": "AssignedTo", "displayName": "Assigned To", "type": "User", "required": false},
+        {"internalName": "DueDate", "displayName": "Due Date", "type": "DateTime", "dateOnly": true, "required": false},
+        {"internalName": "NeedsApproval", "displayName": "Needs Approval", "type": "Boolean", "required": false},
+        {"internalName": "ApprovalOutcome", "displayName": "Approval Outcome", "type": "Choice", "choices": ["Not Required", "Pending", "Approve", "Reject"], "required": false},
+        {"internalName": "ApprovalComments", "displayName": "Approval Comments", "type": "Note", "required": false},
+        {"internalName": "ApprovedOn", "displayName": "Approval Decided On", "type": "DateTime", "dateOnly": false, "required": false},
+        {"internalName": "ResolvedOn", "displayName": "Resolved On", "type": "DateTime", "dateOnly": false, "required": false},
+        {"internalName": "ResolutionNotes", "displayName": "Resolution Notes", "type": "Note", "required": false}
+      ]
+    }
+  ]
+}

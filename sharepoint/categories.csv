@@ -1,0 +1,7 @@
+Title,OwnerEmail,TargetDays,RequiresApproval,ApprovalThreshold,ApproverEmail,IsActive
+IT Access and Accounts,it.servicedesk@contoso.example,2,TRUE,0,it.manager@contoso.example,TRUE
+Hardware and Equipment,it.servicedesk@contoso.example,5,FALSE,1000,it.manager@contoso.example,TRUE
+Software Purchase,it.servicedesk@contoso.example,5,TRUE,0,finance.manager@contoso.example,TRUE
+Facilities Maintenance,facilities@contoso.example,3,FALSE,1500,facilities.manager@contoso.example,TRUE
+Room and Event Setup,facilities@contoso.example,2,FALSE,2000,facilities.manager@contoso.example,TRUE
+Health and Safety,safety@contoso.example,1,FALSE,5000,safety.manager@contoso.example,TRUE

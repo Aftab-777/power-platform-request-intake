@@ -1,0 +1,85 @@
+ID,RequestID,Title,Category,Priority,Status,Location,EstimatedCost,RequestedBy,Department,AssignedTo,Created,DueDate,NeedsApproval,ApprovalOutcome,ApprovedOn,ResolvedOn
+1,SR-00001,Adobe Acrobat Pro licence,Software Purchase,High,Resolved,North Service Centre,395.00,Priya Nair,Human Resources,Ravi Sandhu,2026-11-16T12:40,2026-11-23,Yes,Approve,2026-11-17T09:40,2026-11-25T10:30
+2,SR-00002,Adobe Acrobat Pro licence,Software Purchase,Normal,Resolved,South Service Centre,670.00,Arjun Mehta,Planning,Ravi Sandhu,2026-11-12T12:00,2026-11-19,Yes,Approve,2026-11-16T10:40,2026-12-01T09:30
+3,SR-00003,Broken desk chair,Facilities Maintenance,Urgent,Resolved,Warehouse,3115.00,Priya Nair,Human Resources,Jenna Clarke,2026-12-03T15:00,2026-12-08,Yes,Approve,2026-12-03T17:00,2026-12-04T16:20
+4,SR-00004,New laptop for analyst,Hardware and Equipment,High,Resolved,"Head Office, Floor 2",485.00,Daniel Okafor,Operations,Emily Tran,2026-11-05T10:30,2026-11-12,No,Not Required,,2026-11-11T10:30
+5,SR-00005,Access to shared finance folder,IT Access and Accounts,Urgent,Resolved,Warehouse,0.00,Liam Chen,Customer Service,Emily Tran,2026-10-01T14:50,2026-10-05,Yes,Approve,2026-10-08T11:30,2026-10-16T13:00
+6,SR-00006,Leaking tap in kitchen,Facilities Maintenance,Normal,Rejected,"Head Office, Floor 3",2540.00,Grace Kim,Finance,,2026-11-02T12:10,2026-11-05,Yes,Reject,2026-11-03T15:00,
+7,SR-00007,Training room projector setup,Room and Event Setup,Low,Resolved,"Head Office, Floor 2",0.00,Owen Running Bird,Planning,Jenna Clarke,2026-10-23T09:00,2026-10-27,No,Not Required,,2026-10-27T11:40
+8,SR-00008,Broken desk chair,Facilities Maintenance,Normal,Resolved,Warehouse,555.00,Daniel Okafor,Operations,Jenna Clarke,2026-11-12T09:40,2026-11-17,No,Not Required,,2026-11-12T10:40
+9,SR-00009,New hire account setup,IT Access and Accounts,Normal,Rejected,North Service Centre,0.00,Hannah Weiss,Customer Service,,2026-10-26T13:10,2026-10-28,Yes,Reject,2026-10-27T10:00,
+10,SR-00010,Docking station not detecting display,Hardware and Equipment,Normal,Assigned,"Head Office, Floor 2",2130.00,Sofia Martinez,Communications,Ravi Sandhu,2026-11-12T15:20,2026-11-19,Yes,Approve,2026-11-16T09:10,
+11,SR-00011,Replace failing laptop battery,Hardware and Equipment,Normal,Resolved,"Head Office, Floor 2",1515.00,Priya Nair,Human Resources,Emily Tran,2026-11-09T14:40,2026-11-16,Yes,Approve,2026-11-10T12:20,2026-11-13T09:40
+12,SR-00012,Reporting database read access,IT Access and Accounts,Normal,Resolved,"Head Office, Floor 2",0.00,Daniel Okafor,Operations,Emily Tran,2026-11-25T10:50,2026-11-27,Yes,Approve,2026-12-02T16:50,2026-12-03T15:00
+13,SR-00013,Leaking tap in kitchen,Facilities Maintenance,Urgent,Resolved,"Head Office, Floor 3",0.00,Hannah Weiss,Customer Service,Marco Rossi,2026-10-09T12:10,2026-10-14,No,Not Required,,2026-10-13T11:20
+14,SR-00014,Flickering lights in meeting room,Facilities Maintenance,High,Assigned,"Head Office, Floor 4",885.00,Maya Thompson,Finance,Jenna Clarke,2026-12-09T15:00,2026-12-14,No,Not Required,,
+15,SR-00015,Replace failing laptop battery,Hardware and Equipment,Normal,Resolved,"Head Office, Floor 2",160.00,Hannah Weiss,Customer Service,Ravi Sandhu,2026-11-17T16:00,2026-11-24,No,Not Required,,2026-11-23T10:30
+16,SR-00016,Client workshop catering layout,Room and Event Setup,Normal,Resolved,Warehouse,0.00,Noah Belanger,Operations,Jenna Clarke,2026-11-18T08:20,2026-11-20,No,Not Required,,2026-11-23T08:40
+17,SR-00017,Survey tool subscription,Software Purchase,Normal,Resolved,South Service Centre,595.00,Hannah Weiss,Customer Service,Emily Tran,2026-10-08T12:10,2026-10-15,Yes,Approve,2026-10-15T16:30,2026-11-03T09:00
+18,SR-00018,Access to shared finance folder,IT Access and Accounts,Normal,Resolved,South Service Centre,0.00,Arjun Mehta,Planning,Emily Tran,2026-11-27T14:50,2026-12-01,Yes,Approve,2026-12-01T14:10,2026-12-11T08:50
+19,SR-00019,New hire account setup,IT Access and Accounts,Urgent,Resolved,North Service Centre,0.00,Grace Kim,Finance,Ravi Sandhu,2026-11-16T16:30,2026-11-18,Yes,Approve,2026-11-19T13:20,2026-11-23T12:20
+20,SR-00020,Second monitor for workstation,Hardware and Equipment,Normal,Resolved,"Head Office, Floor 3",2165.00,Grace Kim,Finance,Emily Tran,2026-10-22T08:40,2026-10-29,Yes,Approve,2026-10-22T14:30,2026-11-17T08:10
+21,SR-00021,All-staff meeting room setup,Room and Event Setup,Low,Resolved,North Service Centre,380.00,Grace Kim,Finance,Marco Rossi,2026-11-16T11:50,2026-11-18,No,Not Required,,2026-11-24T10:00
+22,SR-00022,Door badge reader not working,Facilities Maintenance,Normal,Resolved,North Service Centre,0.00,Daniel Okafor,Operations,Jenna Clarke,2026-10-07T08:40,2026-10-12,No,Not Required,,2026-10-08T12:20
+23,SR-00023,Reporting database read access,IT Access and Accounts,Normal,Resolved,South Service Centre,0.00,Liam Chen,Customer Service,Ravi Sandhu,2026-11-19T09:50,2026-11-23,Yes,Approve,2026-11-23T08:50,2026-11-26T14:30
+24,SR-00024,Access to shared finance folder,IT Access and Accounts,Urgent,Cancelled,Warehouse,0.00,Hannah Weiss,Customer Service,,2026-10-17T13:20,2026-10-21,Yes,Approve,2026-10-19T13:20,
+25,SR-00025,Docking station not detecting display,Hardware and Equipment,Normal,In Progress,"Head Office, Floor 3",1295.00,Owen Running Bird,Planning,Emily Tran,2026-11-02T14:10,2026-11-09,Yes,Approve,2026-11-05T13:30,
+26,SR-00026,Second monitor for workstation,Hardware and Equipment,High,Resolved,"Head Office, Floor 3",485.00,Noah Belanger,Operations,Ravi Sandhu,2026-10-12T12:50,2026-10-19,No,Not Required,,2026-10-22T12:50
+27,SR-00027,Door badge reader not working,Facilities Maintenance,Normal,Resolved,"Head Office, Floor 4",0.00,Arjun Mehta,Planning,Jenna Clarke,2026-10-26T12:30,2026-10-29,No,Not Required,,2026-11-02T14:40
+28,SR-00028,All-staff meeting room setup,Room and Event Setup,Low,Resolved,North Service Centre,60.00,Arjun Mehta,Planning,Marco Rossi,2026-11-20T16:20,2026-11-24,No,Not Required,,2026-11-23T11:40
+29,SR-00029,Visio licence,Software Purchase,High,Resolved,"Head Office, Floor 2",835.00,Sofia Martinez,Communications,Emily Tran,2026-10-01T14:20,2026-10-08,Yes,Approve,2026-10-01T16:10,2026-10-12T13:10
+30,SR-00030,Training room projector setup,Room and Event Setup,Low,Resolved,"Head Office, Floor 2",945.00,Priya Nair,Human Resources,Marco Rossi,2026-11-30T11:40,2026-12-02,No,Not Required,,2026-12-02T16:00
+31,SR-00031,Headset for call queue,Hardware and Equipment,Normal,Resolved,"Head Office, Floor 4",1665.00,Daniel Okafor,Operations,Emily Tran,2026-10-23T15:00,2026-10-30,Yes,Approve,2026-10-28T12:30,2026-10-30T13:20
+32,SR-00032,New hire account setup,IT Access and Accounts,High,Resolved,Warehouse,0.00,Priya Nair,Human Resources,Ravi Sandhu,2026-11-02T16:40,2026-11-04,Yes,Approve,2026-11-02T17:40,2026-11-02T19:10
+33,SR-00033,Add user to Teams channel,IT Access and Accounts,Low,Resolved,"Head Office, Floor 2",0.00,Owen Running Bird,Planning,Emily Tran,2026-11-23T14:20,2026-11-25,Yes,Approve,2026-11-25T10:50,2026-11-27T12:40
+34,SR-00034,Training room projector setup,Room and Event Setup,Normal,Assigned,"Head Office, Floor 3",0.00,Noah Belanger,Operations,Marco Rossi,2026-12-12T14:10,2026-12-16,No,Not Required,,
+35,SR-00035,Power BI Pro licence,Software Purchase,High,Resolved,"Head Office, Floor 2",370.00,Daniel Okafor,Operations,Emily Tran,2026-10-12T08:50,2026-10-19,Yes,Approve,2026-10-12T13:20,2026-10-19T12:00
+36,SR-00036,New hire account setup,IT Access and Accounts,Normal,Rejected,"Head Office, Floor 3",0.00,Daniel Okafor,Operations,,2026-10-01T12:50,2026-10-05,Yes,Reject,2026-10-08T16:30,
+37,SR-00037,Docking station not detecting display,Hardware and Equipment,Normal,Resolved,"Head Office, Floor 4",2000.00,Sofia Martinez,Communications,Emily Tran,2026-10-23T09:30,2026-10-30,Yes,Approve,2026-10-28T13:10,2026-11-12T10:50
+38,SR-00038,Adobe Acrobat Pro licence,Software Purchase,Urgent,Resolved,Warehouse,690.00,Owen Running Bird,Planning,Emily Tran,2026-10-12T11:30,2026-10-19,Yes,Approve,2026-10-14T08:00,2026-10-19T12:40
+39,SR-00039,Reset MFA device,IT Access and Accounts,High,Resolved,"Head Office, Floor 4",0.00,Noah Belanger,Operations,Emily Tran,2026-10-05T12:30,2026-10-07,Yes,Approve,2026-10-05T13:30,2026-10-08T13:00
+40,SR-00040,Reporting database read access,IT Access and Accounts,High,Resolved,South Service Centre,0.00,Grace Kim,Finance,Emily Tran,2026-11-02T12:10,2026-11-04,Yes,Approve,2026-11-03T11:20,2026-11-13T13:40
+41,SR-00041,Access to shared finance folder,IT Access and Accounts,Low,Rejected,Warehouse,0.00,Grace Kim,Finance,,2026-11-09T10:40,2026-11-11,Yes,Reject,2026-11-11T13:50,
+42,SR-00042,Client workshop catering layout,Room and Event Setup,Normal,Resolved,"Head Office, Floor 4",835.00,Owen Running Bird,Planning,Jenna Clarke,2026-11-27T14:50,2026-12-01,No,Not Required,,2026-12-02T09:20
+43,SR-00043,Docking station not detecting display,Hardware and Equipment,Low,Resolved,Warehouse,330.00,Maya Thompson,Finance,Ravi Sandhu,2026-10-12T12:20,2026-10-19,No,Not Required,,2026-10-27T13:50
+44,SR-00044,Power BI Pro licence,Software Purchase,High,Resolved,"Head Office, Floor 2",325.00,Arjun Mehta,Planning,Emily Tran,2026-10-19T10:10,2026-10-26,Yes,Approve,2026-10-20T14:20,2026-10-23T08:40
+45,SR-00045,Visio licence,Software Purchase,High,Rejected,"Head Office, Floor 4",510.00,Liam Chen,Customer Service,,2026-10-28T11:00,2026-11-04,Yes,Reject,2026-10-30T14:50,
+46,SR-00046,Reporting database read access,IT Access and Accounts,Low,Rejected,"Head Office, Floor 3",0.00,Owen Running Bird,Planning,,2026-10-12T11:30,2026-10-14,Yes,Reject,2026-10-19T08:40,
+47,SR-00047,Headset for call queue,Hardware and Equipment,High,Rejected,"Head Office, Floor 3",1285.00,Priya Nair,Human Resources,,2026-11-04T09:50,2026-11-11,Yes,Reject,2026-11-05T08:50,
+48,SR-00048,New laptop for analyst,Hardware and Equipment,High,Resolved,Warehouse,1445.00,Owen Running Bird,Planning,Ravi Sandhu,2026-11-18T13:20,2026-11-25,Yes,Approve,2026-11-20T11:10,2026-12-01T13:00
+49,SR-00049,Survey tool subscription,Software Purchase,Normal,Rejected,"Head Office, Floor 4",265.00,Grace Kim,Finance,,2026-10-07T15:20,2026-10-14,Yes,Reject,2026-10-07T16:20,
+50,SR-00050,Headset for call queue,Hardware and Equipment,High,Resolved,North Service Centre,275.00,Maya Thompson,Finance,Emily Tran,2026-11-02T09:30,2026-11-09,No,Not Required,,2026-11-04T16:00
+51,SR-00051,Add user to Teams channel,IT Access and Accounts,Urgent,Resolved,North Service Centre,0.00,Owen Running Bird,Planning,Emily Tran,2026-11-18T12:10,2026-11-20,Yes,Approve,2026-11-25T09:00,2026-11-26T11:30
+52,SR-00052,New hire account setup,IT Access and Accounts,Normal,Resolved,Warehouse,0.00,Arjun Mehta,Planning,Emily Tran,2026-10-26T10:20,2026-10-28,Yes,Approve,2026-11-02T10:30,2026-11-03T16:40
+53,SR-00053,Replace failing laptop battery,Hardware and Equipment,Low,Resolved,Warehouse,240.00,Grace Kim,Finance,Emily Tran,2026-11-06T11:00,2026-11-13,No,Not Required,,2026-11-13T14:00
+54,SR-00054,Ergonomic assessment,Health and Safety,Normal,Resolved,South Service Centre,0.00,Priya Nair,Human Resources,Fatima Yusuf,2026-12-01T08:30,2026-12-02,No,Not Required,,2026-12-01T12:50
+55,SR-00055,Docking station not detecting display,Hardware and Equipment,Normal,Resolved,"Head Office, Floor 3",50.00,Owen Running Bird,Planning,Emily Tran,2026-12-07T11:40,2026-12-14,No,Not Required,,2026-12-10T09:00
+56,SR-00056,Client workshop catering layout,Room and Event Setup,Urgent,Resolved,Warehouse,0.00,Priya Nair,Human Resources,Marco Rossi,2026-12-10T11:30,2026-12-14,No,Not Required,,2026-12-11T09:10
+57,SR-00057,New laptop for analyst,Hardware and Equipment,Normal,Resolved,"Head Office, Floor 3",1405.00,Hannah Weiss,Customer Service,Ravi Sandhu,2026-11-16T12:30,2026-11-23,Yes,Approve,2026-11-19T16:50,2026-12-11T12:40
+58,SR-00058,Flickering lights in meeting room,Facilities Maintenance,Low,Resolved,"Head Office, Floor 3",3195.00,Grace Kim,Finance,Jenna Clarke,2026-11-30T16:00,2026-12-03,Yes,Approve,2026-12-03T15:40,2026-12-08T12:10
+59,SR-00059,Docking station not detecting display,Hardware and Equipment,Normal,Assigned,"Head Office, Floor 4",2095.00,Daniel Okafor,Operations,Ravi Sandhu,2026-11-22T08:30,2026-11-30,Yes,Approve,2026-11-24T14:20,
+60,SR-00060,New hire account setup,IT Access and Accounts,Normal,Resolved,"Head Office, Floor 2",0.00,Hannah Weiss,Customer Service,Emily Tran,2026-10-14T15:40,2026-10-16,Yes,Approve,2026-10-14T17:10,2026-10-16T10:40
+61,SR-00061,First aid kit restock,Health and Safety,Urgent,Resolved,"Head Office, Floor 2",270.00,Sofia Martinez,Communications,Fatima Yusuf,2026-10-17T15:00,2026-10-20,No,Not Required,,2026-10-20T15:50
+62,SR-00062,Flickering lights in meeting room,Facilities Maintenance,Low,Resolved,South Service Centre,0.00,Liam Chen,Customer Service,Marco Rossi,2026-11-03T08:20,2026-11-06,No,Not Required,,2026-11-04T11:30
+63,SR-00063,Training room projector setup,Room and Event Setup,Normal,Cancelled,Warehouse,1305.00,Daniel Okafor,Operations,,2026-10-30T15:20,2026-11-03,No,Not Required,,
+64,SR-00064,New hire account setup,IT Access and Accounts,Normal,Resolved,Warehouse,0.00,Arjun Mehta,Planning,Emily Tran,2026-10-21T15:00,2026-10-23,Yes,Approve,2026-10-22T08:40,2026-11-11T11:00
+65,SR-00065,Headset for call queue,Hardware and Equipment,Low,Resolved,North Service Centre,935.00,Grace Kim,Finance,Ravi Sandhu,2026-10-12T12:10,2026-10-19,No,Not Required,,2026-10-16T16:10
+66,SR-00066,Blocked fire exit,Health and Safety,Normal,Cancelled,Warehouse,265.00,Maya Thompson,Finance,,2026-10-23T11:10,2026-10-26,No,Not Required,,
+67,SR-00067,Adobe Acrobat Pro licence,Software Purchase,Normal,Pending Approval,Warehouse,735.00,Liam Chen,Customer Service,,2026-12-11T12:50,2026-12-18,Yes,Pending,,
+68,SR-00068,Door badge reader not working,Facilities Maintenance,High,Resolved,"Head Office, Floor 4",0.00,Daniel Okafor,Operations,Jenna Clarke,2026-11-02T09:40,2026-11-05,No,Not Required,,2026-11-04T13:00
+69,SR-00069,Reporting database read access,IT Access and Accounts,Low,Pending Approval,Warehouse,0.00,Sofia Martinez,Communications,,2026-12-14T11:40,2026-12-16,Yes,Pending,,
+70,SR-00070,Replace failing laptop battery,Hardware and Equipment,Normal,Resolved,Warehouse,1175.00,Grace Kim,Finance,Ravi Sandhu,2026-10-22T13:30,2026-10-29,Yes,Approve,2026-10-23T08:00,2026-10-30T12:30
+71,SR-00071,Office too cold near windows,Facilities Maintenance,Normal,Resolved,South Service Centre,0.00,Owen Running Bird,Planning,Jenna Clarke,2026-10-12T11:50,2026-10-15,No,Not Required,,2026-10-13T16:30
+72,SR-00072,Second monitor for workstation,Hardware and Equipment,Low,Cancelled,"Head Office, Floor 2",1840.00,Maya Thompson,Finance,,2026-11-13T12:50,2026-11-20,Yes,Approve,2026-11-16T09:30,
+73,SR-00073,Client workshop catering layout,Room and Event Setup,Normal,Resolved,"Head Office, Floor 4",0.00,Priya Nair,Human Resources,Marco Rossi,2026-11-25T09:40,2026-11-27,No,Not Required,,2026-11-30T12:20
+74,SR-00074,Wet floor near entrance,Health and Safety,Normal,In Progress,"Head Office, Floor 4",325.00,Daniel Okafor,Operations,Fatima Yusuf,2026-12-14T10:10,2026-12-15,No,Not Required,,
+75,SR-00075,Replace failing laptop battery,Hardware and Equipment,Normal,Rejected,"Head Office, Floor 4",1545.00,Priya Nair,Human Resources,,2026-12-09T12:50,2026-12-16,Yes,Reject,2026-12-10T12:00,
+76,SR-00076,Ergonomic assessment,Health and Safety,Normal,In Progress,South Service Centre,15.00,Arjun Mehta,Planning,Fatima Yusuf,2026-11-26T12:10,2026-11-27,No,Not Required,,
+77,SR-00077,Office too cold near windows,Facilities Maintenance,Normal,Rejected,"Head Office, Floor 4",1535.00,Liam Chen,Customer Service,,2026-11-04T08:40,2026-11-09,Yes,Reject,2026-11-06T14:40,
+78,SR-00078,Door badge reader not working,Facilities Maintenance,Urgent,Resolved,Warehouse,3105.00,Daniel Okafor,Operations,Jenna Clarke,2026-11-30T15:00,2026-12-03,Yes,Approve,2026-12-02T13:50,2026-12-03T08:20
+79,SR-00079,New laptop for analyst,Hardware and Equipment,Normal,Resolved,Warehouse,1945.00,Priya Nair,Human Resources,Ravi Sandhu,2026-11-10T11:50,2026-11-17,Yes,Approve,2026-11-10T15:40,2026-12-04T16:50
+80,SR-00080,Headset for call queue,Hardware and Equipment,Urgent,Assigned,"Head Office, Floor 2",1400.00,Liam Chen,Customer Service,Emily Tran,2026-11-04T08:20,2026-11-11,Yes,Approve,2026-11-05T14:40,
+81,SR-00081,Office too cold near windows,Facilities Maintenance,Normal,Resolved,"Head Office, Floor 4",3140.00,Priya Nair,Human Resources,Jenna Clarke,2026-11-18T08:00,2026-11-23,Yes,Approve,2026-11-20T08:40,2026-11-24T11:20
+82,SR-00082,Client workshop catering layout,Room and Event Setup,Normal,Resolved,North Service Centre,2450.00,Noah Belanger,Operations,Jenna Clarke,2026-11-11T13:20,2026-11-13,Yes,Approve,2026-11-18T12:10,2026-12-01T09:30
+83,SR-00083,Door badge reader not working,Facilities Maintenance,Normal,Resolved,Warehouse,890.00,Sofia Martinez,Communications,Jenna Clarke,2026-11-06T16:30,2026-11-11,No,Not Required,,2026-11-09T12:20
+84,SR-00084,Broken desk chair,Facilities Maintenance,Low,Resolved,"Head Office, Floor 4",0.00,Owen Running Bird,Planning,Jenna Clarke,2026-11-13T13:30,2026-11-18,No,Not Required,,2026-11-17T15:30

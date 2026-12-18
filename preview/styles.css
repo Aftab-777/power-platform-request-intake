@@ -1,0 +1,49 @@
+:root { --ink:#1d2730; --muted:#5b6770; --line:#d9dee3; --bg:#f4f6f8; --brand:#1f5fa8; --ok:#2e7d32; --warn:#b26a00; --bad:#8a1c1c; }
+* { box-sizing:border-box; }
+body { margin:0; font:15px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif; color:var(--ink); background:var(--bg); }
+header.site { display:flex; gap:24px; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; padding:24px 32px 8px; max-width:1180px; margin:auto; }
+header.site h1 { margin:0 0 4px; font-size:26px; }
+header.site p { margin:0; max-width:680px; color:var(--muted); }
+.persona { font-weight:600; display:flex; flex-direction:column; gap:4px; }
+select, input, textarea, button { font:inherit; }
+select, input, textarea { padding:8px 10px; border:1px solid #9aa5ae; border-radius:6px; background:#fff; color:var(--ink); width:100%; }
+main { display:grid; grid-template-columns:minmax(320px, 440px) 1fr; gap:32px; padding:16px 32px 32px; max-width:1180px; margin:auto; }
+@media (max-width:860px) { main { grid-template-columns:1fr; padding:16px; } header.site { padding:16px; } }
+.device { background:#fff; border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:0 6px 24px rgba(20,40,60,.08); min-height:640px; display:flex; flex-direction:column; }
+.appbar { background:var(--brand); color:#fff; padding:14px 18px; font-weight:600; display:flex; justify-content:space-between; align-items:center; }
+.appbar .link { color:#fff; }
+.screen { padding:16px; overflow:auto; flex:1; }
+.screen:focus { outline:none; }
+.row { display:flex; gap:8px; align-items:center; margin-bottom:12px; }
+.card { border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-bottom:8px; cursor:pointer; background:#fff; width:100%; text-align:left; display:block; }
+.card:hover, .card:focus-visible { border-color:var(--brand); outline:2px solid transparent; box-shadow:0 0 0 2px rgba(31,95,168,.25); }
+.card .title { font-weight:600; }
+.meta { color:var(--muted); font-size:13px; }
+.pill { display:inline-block; padding:2px 8px; border-radius:999px; color:#fff; font-size:12px; font-weight:600; white-space:nowrap; }
+.overdue { color:var(--bad); font-weight:600; font-size:13px; }
+.btn { background:var(--brand); color:#fff; border:0; border-radius:6px; padding:9px 14px; cursor:pointer; font-weight:600; }
+.btn.secondary { background:#fff; color:var(--brand); border:1px solid var(--brand); }
+.btn:disabled { background:#aab4bd; cursor:not-allowed; }
+.link { background:none; border:0; color:var(--brand); cursor:pointer; padding:0; font-weight:600; }
+label.field { display:block; margin-bottom:12px; font-weight:600; font-size:14px; }
+label.field span.req { color:var(--bad); }
+label.field input, label.field select, label.field textarea { margin-top:4px; font-weight:400; }
+.hint { background:#eef4fb; border-left:4px solid var(--brand); padding:8px 10px; font-size:14px; margin-bottom:12px; }
+.hint.warn { background:#fff6e5; border-color:var(--warn); }
+dl { display:grid; grid-template-columns:130px 1fr; gap:6px 10px; margin:0 0 16px; }
+dt { color:var(--muted); } dd { margin:0; }
+.timeline { list-style:none; padding:0; margin:0 0 16px; border-left:2px solid var(--line); }
+.timeline li { padding:0 0 12px 14px; position:relative; }
+.timeline li::before { content:""; position:absolute; left:-7px; top:4px; width:12px; height:12px; border-radius:50%; background:var(--brand); }
+.kpis { display:grid; grid-template-columns:repeat(2, 1fr); gap:8px; margin-bottom:16px; }
+.kpi { border:1px solid var(--line); border-radius:10px; padding:10px; }
+.kpi b { display:block; font-size:24px; }
+table { border-collapse:collapse; width:100%; font-size:13px; margin-bottom:16px; }
+th, td { text-align:left; padding:6px 4px; border-bottom:1px solid var(--line); }
+td.num, th.num { text-align:right; }
+.bar { height:10px; background:var(--brand); border-radius:3px; }
+.explain h2 { font-size:17px; margin:0 0 8px; }
+.explain ul { padding-left:18px; }
+.small { font-size:13px; color:var(--muted); }
+footer.site { max-width:1180px; margin:auto; padding:0 32px 24px; }
+code { background:#e8ecef; padding:1px 4px; border-radius:4px; }

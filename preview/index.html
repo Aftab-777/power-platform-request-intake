@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service Request Intake: clickable preview</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div>
+    <h1>Service Request Intake</h1>
+    <p>A clickable preview of the Power Apps canvas app, running on 84 fictional requests. The real solution runs on SharePoint, Power Apps and Power Automate; this page mirrors its screens and rules so it can be explored without a Microsoft 365 account.</p>
+  </div>
+  <label class="persona">Viewing as
+    <select id="persona" aria-label="Choose whose view to see">
+      <option value="requester">Requester (Maya Thompson)</option>
+      <option value="desk">IT service desk (category owner)</option>
+      <option value="manager">Manager report</option>
+    </select>
+  </label>
+</header>
+
+<main>
+  <section class="device" aria-label="App preview">
+    <div class="appbar"><span id="screenTitle">My requests</span><button id="backBtn" class="link" hidden>Back</button></div>
+    <div id="screen" class="screen" tabindex="-1"></div>
+  </section>
+
+  <aside class="explain">
+    <h2>What this screen shows</h2>
+    <div id="explain"></div>
+    <h2>Rules behind it</h2>
+    <ul>
+      <li>Due date = submission date plus the category's target business days (Monday to Friday; weekend submissions start Monday).</li>
+      <li>Approval is needed when the category always requires it or the estimated cost reaches its threshold.</li>
+      <li>Overdue = still open and the due date is before today. The preview's "today" is the snapshot date, <span id="asOf"></span>.</li>
+    </ul>
+    <p class="small">Source files: <code>canvas-app/POWER_FX.md</code>, <code>power-automate/</code>, <code>scripts/rules.py</code>.</p>
+  </aside>
+</main>
+
+<footer class="site small">All people, locations and requests are fictional. New requests you submit here are kept only in this browser.</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
