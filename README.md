@@ -16,7 +16,7 @@ An independent portfolio project by **Aftab Ahmed** that replaces email-based IT
 - Flows: [route and approve](power-automate/01-route-and-approve.md) · [status emails](power-automate/02-notify-status-change.md) · [daily overdue digest](power-automate/03-daily-overdue-digest.md)
 - [Build guide](docs/BUILD_GUIDE.md) · [Test plan](docs/TEST_PLAN.md) · [KPI summary](reports/kpi_summary.md)
 
-The web preview mirrors the canvas app's screens and rules so the solution can be explored without a Microsoft 365 account. The screenshots show that preview.
+The web preview mirrors the canvas app's screens and rules so the solution can be explored without a Microsoft 365 account. The screenshots show that preview. The SharePoint setup script passes a PowerShell syntax check, and the business rules, data and schema are covered by automated tests, but the app and flows have **not yet been built and run in a Microsoft 365 tenant**; the [build guide](docs/BUILD_GUIDE.md) and [test plan](docs/TEST_PLAN.md) describe how.
 
 ## What it does
 
